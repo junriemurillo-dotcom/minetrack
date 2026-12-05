@@ -1,10 +1,12 @@
 {
   "success": true,
+  "reference_date": "2026-11-24",
   "data": [
-    { "id": 1, "name": "Excavator EX-12", "type": "Excavator", "site_name": "North Ridge", "status": "active", "last_inspection": "2026-10-01" },
-    { "id": 2, "name": "Haul Truck HT-08", "type": "Haul truck", "site_name": "West Quarry", "status": "maintenance", "last_inspection": "2026-09-22" },
-    { "id": 3, "name": "Drill Rig DR-04", "type": "Drill rig", "site_name": "North Ridge", "status": "active", "last_inspection": "2026-10-05" },
-    { "id": 4, "name": "Loader LD-17", "type": "Wheel loader", "site_name": "East Basin", "status": "active", "last_inspection": "2026-09-28" },
-    { "id": 5, "name": "Crusher CR-03", "type": "Crusher", "site_name": "West Quarry", "status": "maintenance", "last_inspection": "2026-09-15" }
+    {"id": 1, "name": "Excavator EX-12", "type": "Excavator", "site_id": 1, "site_name": "Ampayon", "status": "maintenance", "last_inspection": "2026-10-25"},
+    {"id": 2, "name": "Haul Truck HT-08", "type": "Haul truck", "site_id": 2, "site_name": "Taguibo", "status": "maintenance", "last_inspection": "2026-10-15"},
+    {"id": 3, "name": "Drill Rig DR-04", "type": "Drill rig", "site_id": 3, "site_name": "Sumilihon", "status": "active", "last_inspection": "2026-11-18"},
+    {"id": 4, "name": "Loader LD-17", "type": "Wheel loader", "site_id": 3, "site_name": "Sumilihon", "status": "active", "last_inspection": "2026-11-12"},
+    {"id": 5, "name": "Crusher CR-03", "type": "Crusher", "site_id": 2, "site_name": "Taguibo", "status": "maintenance", "last_inspection": "2026-10-05"},
+    {"id": 6, "name": "Water Truck WT-02", "type": "Water truck", "site_id": 1, "site_name": "Ampayon", "status": "active", "last_inspection": "2026-11-21"}
   ]
 }

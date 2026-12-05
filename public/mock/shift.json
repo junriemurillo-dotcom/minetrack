@@ -1,12 +1,13 @@
 {
   "success": true,
+  "reference_date": "2026-11-24",
   "data": {
     "name": "Morning shift",
     "start": "06:00",
     "end": "14:00",
     "status": "active",
-    "checked_in": 28,
-    "total": 32,
+    "checked_in": 4,
+    "total": 4,
     "site": "Ampayon",
     "weather": "Clear · 24°C · Low wind"
   }

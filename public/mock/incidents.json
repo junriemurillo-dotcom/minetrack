@@ -1,9 +1,114 @@
 {
   "success": true,
+  "reference_date": "2026-11-24",
   "data": [
-    { "id": "INC-0241", "title": "Hydraulic leak on Excavator EX-12", "site_name": "North Ridge", "severity": "high", "status": "open", "reported_at": "2026-10-14T09:42:00" },
-    { "id": "INC-0240", "title": "Loose guard rail near crusher", "site_name": "West Quarry", "severity": "medium", "status": "open", "reported_at": "2026-10-13T15:10:00" },
-    { "id": "INC-0239", "title": "PPE compliance observation", "site_name": "East Basin", "severity": "low", "status": "open", "reported_at": "2026-10-12T11:25:00" },
-    { "id": "INC-0238", "title": "Dust level above threshold", "site_name": "North Ridge", "severity": "medium", "status": "closed", "reported_at": "2026-10-10T08:05:00" }
+    {
+      "id": "INC-0244", "title": "Worker slipped on wet ramp", "site_id": 1, "site_name": "Ampayon", "severity": "high", "type": "Injury or near miss", "status": "reported",
+      "reporter_id": 4, "reporter_name": "Grace V. Dailo", "occurred_at": "2026-11-24T13:00:00", "reported_at": "2026-11-24T13:00:00",
+      "latitude": 8.9606, "longitude": 125.6033, "accuracy_m": 9, "location_source": "gps",
+      "description": "A co-worker slipped on the wet access ramp near the fuel bay and twisted an ankle. First aid was given and the ramp was coned off.",
+      "equipment_id": null,
+      "actions": [],
+      "activity": [
+        {"at": "2026-11-24T13:00:00", "by": "Grace V. Dailo", "text": "Reported with GPS location", "status": "reported"}
+      ],
+      "reviewer_name": null
+    },
+    {
+      "id": "INC-0243", "title": "Blocked emergency exit in the workshop", "site_id": 2, "site_name": "Taguibo", "severity": "medium", "type": "Safety violation", "status": "reported",
+      "reporter_id": 2, "reporter_name": "Prince T. Panganiban", "occurred_at": "2026-11-24T11:00:00", "reported_at": "2026-11-24T11:00:00",
+      "latitude": 8.9774, "longitude": 125.6259, "accuracy_m": 15, "location_source": "gps",
+      "description": "Spare tyres are stored in front of the east emergency exit of the workshop. The exit cannot be opened fully.",
+      "equipment_id": null,
+      "actions": [],
+      "activity": [
+        {"at": "2026-11-24T11:00:00", "by": "Prince T. Panganiban", "text": "Reported with GPS location", "status": "reported"}
+      ],
+      "reviewer_name": null
+    },
+    {
+      "id": "INC-0242", "title": "Unsecured load on the haul road", "site_id": 2, "site_name": "Taguibo", "severity": "medium", "type": "Safety violation", "status": "under_review",
+      "reporter_id": 2, "reporter_name": "Prince T. Panganiban", "occurred_at": "2026-11-23T12:00:00", "reported_at": "2026-11-23T12:00:00",
+      "latitude": 8.9792, "longitude": 125.6236, "accuracy_m": 20, "location_source": "gps",
+      "description": "A light truck was seen carrying loose steel plates without tie-downs on the main haul road.",
+      "equipment_id": null,
+      "actions": [],
+      "activity": [
+        {"at": "2026-11-23T12:00:00", "by": "Prince T. Panganiban", "text": "Reported with GPS location", "status": "reported"},
+        {"at": "2026-11-23T14:00:00", "by": "Chonadel O. Terrado", "text": "Under review: checking the CCTV footage with security", "status": "under_review"}
+      ],
+      "reviewer_name": "Chonadel O. Terrado"
+    },
+    {
+      "id": "INC-0241", "title": "Hydraulic leak on Excavator EX-12", "site_id": 1, "site_name": "Ampayon", "severity": "high", "type": "Equipment failure", "status": "in_progress",
+      "reporter_id": 4, "reporter_name": "Grace V. Dailo", "occurred_at": "2026-11-14T10:00:00", "reported_at": "2026-11-14T10:00:00",
+      "latitude": 8.9594, "longitude": 125.6019, "accuracy_m": 12, "location_source": "gps",
+      "description": "Hydraulic fluid leaking from the boom cylinder hose during loading. The operator stopped the machine and placed cones around the spill.",
+      "equipment_id": 1,
+      "actions": [
+        {"id": 1, "task": "Stop EX-12 and apply lock-out / tag-out", "assignee_id": 2, "assignee_name": "Prince T. Panganiban", "due": "2026-11-14", "done_at": "2026-11-14T11:00:00", "done_note": "Locked out and tagged."},
+        {"id": 2, "task": "Contain and clean up the spill", "assignee_id": 2, "assignee_name": "Prince T. Panganiban", "due": "2026-11-14", "done_at": "2026-11-14T13:00:00", "done_note": "Spill kit used; soil bagged for disposal."},
+        {"id": 3, "task": "Replace the boom cylinder hose", "assignee_id": null, "assignee_name": "Maintenance team", "due": "2026-11-16", "done_at": null, "done_note": null}
+      ],
+      "activity": [
+        {"at": "2026-11-14T10:00:00", "by": "Grace V. Dailo", "text": "Reported with GPS location", "status": "reported"},
+        {"at": "2026-11-14T10:16:00", "by": "Chonadel O. Terrado", "text": "Under review: confirmed on site", "status": "under_review"},
+        {"at": "2026-11-14T10:23:00", "by": "Chonadel O. Terrado", "text": "Action in progress: 3 corrective actions assigned. Excavator EX-12 set to Maintenance.", "status": "in_progress"},
+        {"at": "2026-11-14T11:00:00", "by": "Prince T. Panganiban", "text": "Action done: Stop EX-12 and apply lock-out / tag-out", "status": null},
+        {"at": "2026-11-14T13:00:00", "by": "Prince T. Panganiban", "text": "Action done: Contain and clean up the spill", "status": null}
+      ],
+      "reviewer_name": "Chonadel O. Terrado"
+    },
+    {
+      "id": "INC-0240", "title": "Loose guard rail near the crusher", "site_id": 2, "site_name": "Taguibo", "severity": "medium", "type": "Equipment failure", "status": "in_progress",
+      "reporter_id": 2, "reporter_name": "Prince T. Panganiban", "occurred_at": "2026-11-13T09:00:00", "reported_at": "2026-11-13T09:00:00",
+      "latitude": 8.9785, "longitude": 125.6255, "accuracy_m": 18, "location_source": "gps",
+      "description": "The guard rail on the crusher walkway moves when leaned on. Two bolts are missing at the base.",
+      "equipment_id": 5,
+      "actions": [
+        {"id": 4, "task": "Re-fasten and weld the guard rail base", "assignee_id": null, "assignee_name": "Maintenance team", "due": "2026-11-26", "done_at": null, "done_note": null}
+      ],
+      "activity": [
+        {"at": "2026-11-13T09:00:00", "by": "Prince T. Panganiban", "text": "Reported", "status": "reported"},
+        {"at": "2026-11-13T12:00:00", "by": "Chonadel O. Terrado", "text": "Under review", "status": "under_review"},
+        {"at": "2026-11-13T13:00:00", "by": "Chonadel O. Terrado", "text": "Action in progress: 1 corrective action assigned", "status": "in_progress"}
+      ],
+      "reviewer_name": "Chonadel O. Terrado"
+    },
+    {
+      "id": "INC-0239", "title": "PPE compliance observation", "site_id": 1, "site_name": "Ampayon", "severity": "low", "type": "Safety violation", "status": "resolved",
+      "reporter_id": 4, "reporter_name": "Grace V. Dailo", "occurred_at": "2026-11-12T11:00:00", "reported_at": "2026-11-12T11:00:00",
+      "latitude": 8.9603, "longitude": 125.6014, "accuracy_m": 25, "location_source": "gps",
+      "description": "Two contractors were working near the excavator loading area without safety glasses during the morning shift.",
+      "equipment_id": null,
+      "actions": [
+        {"id": 5, "task": "Toolbox talk on eye protection for contractors", "assignee_id": 3, "assignee_name": "Chonadel O. Terrado", "due": "2026-11-13", "done_at": "2026-11-13T14:00:00", "done_note": "Talk done with 14 attendees."}
+      ],
+      "activity": [
+        {"at": "2026-11-12T11:00:00", "by": "Grace V. Dailo", "text": "Reported", "status": "reported"},
+        {"at": "2026-11-12T13:00:00", "by": "Chonadel O. Terrado", "text": "Under review", "status": "under_review"},
+        {"at": "2026-11-12T14:00:00", "by": "Chonadel O. Terrado", "text": "Action in progress: 1 corrective action assigned", "status": "in_progress"},
+        {"at": "2026-11-13T14:00:00", "by": "Chonadel O. Terrado", "text": "Resolved: toolbox talk completed", "status": "resolved"}
+      ],
+      "reviewer_name": "Chonadel O. Terrado"
+    },
+    {
+      "id": "INC-0238", "title": "Dust level above threshold", "site_id": 1, "site_name": "Ampayon", "severity": "medium", "type": "Environmental", "status": "closed",
+      "reporter_id": 3, "reporter_name": "Chonadel O. Terrado", "occurred_at": "2026-11-10T08:00:00", "reported_at": "2026-11-10T08:00:00",
+      "latitude": 8.9591, "longitude": 125.6038, "accuracy_m": 30, "location_source": "gps",
+      "description": "Dust monitor at the stockpile area showed readings above the site limit for two hours.",
+      "equipment_id": null,
+      "actions": [
+        {"id": 6, "task": "Run the water truck on the haul road every 2 hours", "assignee_id": 2, "assignee_name": "Prince T. Panganiban", "due": "2026-11-11", "done_at": "2026-11-11T12:00:00", "done_note": "Schedule posted and followed."}
+      ],
+      "activity": [
+        {"at": "2026-11-10T08:00:00", "by": "Chonadel O. Terrado", "text": "Reported", "status": "reported"},
+        {"at": "2026-11-10T09:00:00", "by": "Chonadel O. Terrado", "text": "Under review", "status": "under_review"},
+        {"at": "2026-11-10T10:00:00", "by": "Chonadel O. Terrado", "text": "Action in progress: 1 corrective action assigned", "status": "in_progress"},
+        {"at": "2026-11-11T12:00:00", "by": "Chonadel O. Terrado", "text": "Resolved: readings back under the limit", "status": "resolved"},
+        {"at": "2026-11-12T09:00:00", "by": "Chonadel O. Terrado", "text": "Closed: checked on site for two days", "status": "closed"}
+      ],
+      "reviewer_name": "Chonadel O. Terrado"
+    }
   ]
 }

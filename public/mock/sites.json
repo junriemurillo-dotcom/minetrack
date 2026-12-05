@@ -1,0 +1,9 @@
+{
+  "success": true,
+  "reference_date": "2026-11-24",
+  "data": [
+    {"id": 1, "name": "Ampayon", "code": "AMP", "status": "active", "latitude": 8.9599, "longitude": 125.6027, "radius_m": 600, "address": "Brgy. Ampayon, Butuan City"},
+    {"id": 2, "name": "Taguibo", "code": "TAG", "status": "active", "latitude": 8.978, "longitude": 125.6249, "radius_m": 600, "address": "Brgy. Taguibo, Butuan City"},
+    {"id": 3, "name": "Sumilihon", "code": "SUM", "status": "active", "latitude": 8.9905, "longitude": 125.6143, "radius_m": 600, "address": "Brgy. Sumilihon, Butuan City"}
+  ]
+}

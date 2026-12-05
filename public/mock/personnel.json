@@ -1,0 +1,22 @@
+{
+  "success": true,
+  "reference_date": "2026-11-24",
+  "data": {
+    "people": [
+      {"id": 1, "full_name": "Grace V. Dailo", "position": "Equipment Operator", "site_id": 1, "shift": "Morning"},
+      {"id": 2, "full_name": "Prince T. Panganiban", "position": "Site Supervisor", "site_id": 1, "shift": "Morning"},
+      {"id": 3, "full_name": "Chonadel O. Terrado", "position": "Safety Officer", "site_id": 1, "shift": "Day"},
+      {"id": 4, "full_name": "John Paul P. Duro", "position": "Haul Truck Driver", "site_id": 2, "shift": "Morning"},
+      {"id": 5, "full_name": "Carl Bernal", "position": "Safety Officer", "site_id": 3, "shift": "Day"},
+      {"id": 6, "full_name": "Junrie D. Murillo", "position": "Operations Manager", "site_id": 1, "shift": "Morning"}
+    ],
+    "attendance": [
+      {"person_id": 1, "date": "2026-11-24", "status": "present"},
+      {"person_id": 2, "date": "2026-11-24", "status": "present"},
+      {"person_id": 3, "date": "2026-11-24", "status": "late"},
+      {"person_id": 4, "date": "2026-11-24", "status": "present"},
+      {"person_id": 5, "date": "2026-11-24", "status": "absent"},
+      {"person_id": 6, "date": "2026-11-24", "status": "present"}
+    ]
+  }
+}

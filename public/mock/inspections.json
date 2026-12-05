@@ -1,0 +1,11 @@
+{
+  "success": true,
+  "reference_date": "2026-11-24",
+  "data": [
+    {"id": 1, "equipment_id": 6, "date": "2026-11-21", "inspector": "Chonadel O. Terrado", "checks": {"brakes": "pass", "lights_horn": "pass", "hydraulics": "pass", "tyres_tracks": "pass", "fire_extinguisher": "pass"}, "result": "pass", "notes": "All good."},
+    {"id": 2, "equipment_id": 3, "date": "2026-11-18", "inspector": "Ana R. Reyes", "checks": {"brakes": "pass", "lights_horn": "pass", "hydraulics": "pass", "tyres_tracks": "pass", "fire_extinguisher": "pass"}, "result": "pass", "notes": "Drill rods replaced last week."},
+    {"id": 3, "equipment_id": 4, "date": "2026-11-12", "inspector": "Ana R. Reyes", "checks": {"brakes": "pass", "lights_horn": "pass", "hydraulics": "pass", "tyres_tracks": "pass", "fire_extinguisher": "pass"}, "result": "pass", "notes": ""},
+    {"id": 4, "equipment_id": 1, "date": "2026-10-25", "inspector": "Chonadel O. Terrado", "checks": {"brakes": "pass", "lights_horn": "pass", "hydraulics": "pass", "tyres_tracks": "pass", "fire_extinguisher": "pass"}, "result": "pass", "notes": ""},
+    {"id": 5, "equipment_id": 2, "date": "2026-10-15", "inspector": "Chonadel O. Terrado", "checks": {"brakes": "fail", "lights_horn": "pass", "hydraulics": "pass", "tyres_tracks": "pass", "fire_extinguisher": "pass"}, "result": "fail", "notes": "Brake pads worn; truck sent to maintenance."}
+  ]
+}
