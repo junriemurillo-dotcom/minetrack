@@ -52,8 +52,9 @@ function draw() {
     m.on('click', () => emit('select', s.id))
     if (s.id === props.selectedId) setTimeout(() => m.openPopup(), 0)
   }
-  if (props.showIncidents) {
+    if (props.showIncidents) {
     for (const i of props.incidents) {
+      bounds.push([i.latitude, i.longitude])
       const m = L.marker([i.latitude, i.longitude], { icon: incidentIcon(i.severity), title: `${i.id}: ${i.title} (${i.severity})`, alt: i.title }).addTo(layer)
       m.bindPopup(`<strong>${esc(i.id)}</strong> · ${esc(i.severity)} severity<br>${esc(i.title)}<br><a href="/incidents/${esc(i.id)}">Open incident</a>`)
     }
