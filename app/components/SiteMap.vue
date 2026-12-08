@@ -26,7 +26,7 @@ function sitePin(site, selected) {
     html: `<svg width="34" height="44" viewBox="0 0 34 44" aria-hidden="true"><path d="M17 2C9 2 2.5 8.4 2.5 16.4 2.5 27 17 42 17 42s14.5-15 14.5-25.6C31.5 8.4 25 2 17 2z" fill="${fill}" stroke="#1f2937" stroke-width="${selected ? 3.5 : 2}"/><circle cx="17" cy="16" r="5.5" fill="#1f2937"/></svg><span class="mt-label">${esc(site.name)}</span>`
   })
 }
-const incidentIcon = (sev) => L.divIcon({ className: 'mt-inc', iconSize: [22, 22], iconAnchor: [11, 11],
+const incidentIcon = (sev) => L.divIcon({ className: 'mt-inc', iconSize: [26, 26], iconAnchor: [13, 13],
   html: `<span style="background:${SEV[sev] || '#6b7280'}">!</span>` })
 
 function draw() {
@@ -93,7 +93,7 @@ defineExpose({ focusSite })
 .mt-pin { position: relative; }
 .mt-pin .mt-label { position: absolute; left: 36px; top: 6px; white-space: nowrap; font-weight: 700; font-size: 13px; color: #1f2937;
   text-shadow: 0 0 3px #fff, 0 0 3px #fff, 0 0 3px #fff; }
-.mt-inc span { display: grid; place-items: center; width: 22px; height: 22px; border-radius: 50%; color: #fff; font-weight: 800; font-size: 13px; border: 2px solid #fff; box-shadow: 0 1px 3px rgba(0,0,0,.4); }
+.mt-inc span { display: grid; place-items: center; width: 26px; height: 26px; border-radius: 50%; color: #fff; font-weight: 800; font-size: 13px; border: 2px solid #fff; box-shadow: 0 1px 3px rgba(0,0,0,.4); }
 .mt-sub { color: #4b5563; font-size: 12px; }
 .mt-kv { margin-top: 6px; border-collapse: collapse; font-size: 13px; }
 .mt-kv td { padding: 3px 10px 3px 0; border-top: 1px solid #e5e7eb; }
