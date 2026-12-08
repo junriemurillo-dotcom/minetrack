@@ -1,4 +1,6 @@
 <script setup>
+// Leaflet's CSS is loaded here, so it downloads only when a map is shown (not on every page).
+import 'leaflet/dist/leaflet.css'
 // Interactive map (Leaflet + OpenStreetMap tiles). Used in two ways:
 //  - mode "sites": site pins and incident markers with popups (Sites page)
 //  - mode "pick": one draggable pin to set an incident's location (incident form)

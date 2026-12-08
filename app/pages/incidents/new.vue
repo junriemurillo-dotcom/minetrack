@@ -112,7 +112,7 @@ const attrs = (f) => ({ id: f, 'aria-invalid': !!errors.value[f], 'aria-describe
         <button v-if="pin" type="button" class="btn btn-danger" @click="clearLocation">Clear location</button>
       </div>
       <p v-if="locMsg" class="alert alert-info" role="status">{{ locMsg }}</p>
-      <ClientOnly><SiteMap v-if="showMap" mode="pick" :sites="site ? [site] : sites.list" :pin="pin" height="300px" label="Map for setting the incident location. Click the map or drag the pin." @pick="pick" /></ClientOnly>
+      <ClientOnly><LazySiteMap v-if="showMap" mode="pick" :sites="site ? [site] : sites.list" :pin="pin" height="300px" label="Map for setting the incident location. Click the map or drag the pin." @pick="pick" /></ClientOnly>
       <div v-if="pin" class="gps" :class="{ warn: outside }" role="status">
         <MapPin :size="18" aria-hidden="true" />
         <span><strong>{{ fmtCoord(pin.lat, pin.lng) }}</strong><br>

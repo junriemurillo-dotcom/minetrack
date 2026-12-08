@@ -106,7 +106,7 @@ const DOT = { reported: '#6b7280', under_review: '#1e40af', in_progress: '#f59e0
             <div><dt>Location</dt><dd>{{ fmtCoord(inc.latitude, inc.longitude) }}<br><span class="muted small">{{ inc.location_source === 'site' ? 'Approximate (site center)' : inc.accuracy_m ? `GPS, ±${inc.accuracy_m} m` : 'Set on the map' }}</span></dd></div>
             <div v-if="inc.reviewer_name"><dt>Reviewer</dt><dd>{{ inc.reviewer_name }}</dd></div>
           </dl>
-          <ClientOnly><SiteMap v-if="site" :sites="[site]" :incidents="[inc]" height="220px" :label="`Map showing where ${inc.id} was reported`" /></ClientOnly>
+          <ClientOnly><LazySiteMap v-if="site" :sites="[site]" :incidents="[inc]" height="220px" :label="`Map showing where ${inc.id} was reported`" /></ClientOnly>
           <p class="desc"><span class="muted">Description:</span> {{ inc.description }}</p>
         </div>
 

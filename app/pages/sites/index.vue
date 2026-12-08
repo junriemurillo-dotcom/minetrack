@@ -27,7 +27,7 @@ function choose(id) { sites.select(id); mapRef.value?.focusSite(id) }
       <div class="card map-card">
         <label class="toggle"><input v-model="showIncidents" type="checkbox" /> Show open incidents ({{ openIncidents.length }})</label>
         <ClientOnly>
-          <SiteMap ref="mapRef" :sites="shown" :incidents="openIncidents" :selected-id="sites.selectedId" :show-incidents="showIncidents" height="560px" @select="sites.select" />
+          <LazySiteMap ref="mapRef" :sites="shown" :incidents="openIncidents" :selected-id="sites.selectedId" :show-incidents="showIncidents" height="560px" @select="sites.select" />
         </ClientOnly>
         <div class="legend" aria-label="Map legend">
           <span><i class="pin"></i>Mine site (name shown)</span>
