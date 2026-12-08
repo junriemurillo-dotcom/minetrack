@@ -59,7 +59,7 @@ function draw() {
       m.bindPopup(`<strong>${esc(i.id)}</strong> · ${esc(i.severity)} severity<br>${esc(i.title)}<br><a href="/incidents/${esc(i.id)}">Open incident</a>`)
     }
   }
-  if (bounds.length && !map._mtFitted) { map.fitBounds(bounds, { padding: [60, 60], maxZoom: 14 }); map._mtFitted = true }
+    if (bounds.length && !map._mtFitted) { map.fitBounds(bounds, { paddingTopLeft: [30, 50], paddingBottomRight: [30, 20], maxZoom: 14 }); map._mtFitted = true }
 }
 
 onMounted(async () => {
