@@ -41,7 +41,7 @@ function draw() {
     } else if (props.sites[0]) map.setView([props.sites[0].latitude, props.sites[0].longitude], 14)
     return
   }
-  const bounds = []
+    const bounds = []
   for (const s of props.sites) {
     bounds.push([s.latitude, s.longitude])
     L.circle([s.latitude, s.longitude], { radius: s.radius_m, color: '#b45309', weight: 1, fillOpacity: 0.06, interactive: false }).addTo(layer)
@@ -52,14 +52,14 @@ function draw() {
     m.on('click', () => emit('select', s.id))
     if (s.id === props.selectedId) setTimeout(() => m.openPopup(), 0)
   }
-    if (props.showIncidents) {
+  if (props.showIncidents) {
     for (const i of props.incidents) {
       bounds.push([i.latitude, i.longitude])
-      const m = L.marker([i.latitude, i.longitude], { icon: incidentIcon(i.severity), title: `${i.id}: ${i.title} (${i.severity})`, alt: i.title }).addTo(layer)
+      const m = L.marker([i.latitude, i.longitude], { icon: incidentIcon(i.severity), title: `${i.id}: ${i.title} (${i.severity})`, alt: i.title, zIndexOffset: props.incidents.length === 1 ? 1000 : 0 }).addTo(layer)
       m.bindPopup(`<strong>${esc(i.id)}</strong> · ${esc(i.severity)} severity<br>${esc(i.title)}<br><a href="/incidents/${esc(i.id)}">Open incident</a>`)
     }
   }
-    if (bounds.length && !map._mtFitted) { map.fitBounds(bounds, { paddingTopLeft: [30, 50], paddingBottomRight: [30, 20], maxZoom: 14 }); map._mtFitted = true }
+  if (bounds.length && !map._mtFitted) { map.fitBounds(bounds, { paddingTopLeft: [30, 50], paddingBottomRight: [30, 20], maxZoom: 14 }); map._mtFitted = true }
 }
 
 onMounted(async () => {
