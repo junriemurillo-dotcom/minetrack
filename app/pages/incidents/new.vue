@@ -112,6 +112,7 @@ const attrs = (f) => ({ id: f, 'aria-invalid': !!errors.value[f], 'aria-describe
         <button v-if="pin" type="button" class="btn btn-danger" @click="clearLocation">Clear location</button>
       </div>
       <p v-if="locMsg" class="alert alert-info" role="status">{{ locMsg }}</p>
+      <ClientOnly><SiteMap v-if="showMap" mode="pick" :sites="site ? [site] : sites.list" :pin="pin" height="300px" label="Map for setting the incident location. Click the map or drag the pin." @pick="pick" /></ClientOnly>
       <div v-if="pin" class="gps" :class="{ warn: outside }" role="status">
         <MapPin :size="18" aria-hidden="true" />
         <span><strong>{{ fmtCoord(pin.lat, pin.lng) }}</strong><br>
@@ -120,8 +121,6 @@ const attrs = (f) => ({ id: f, 'aria-invalid': !!errors.value[f], 'aria-describe
       </div>
       <p v-else class="hint">No location yet. If you skip this, the site's center is used and the report is marked “approximate location”.</p>
       <p v-if="errors.location" id="location-error" class="error" role="alert">{{ errors.location }}</p>
-      <ClientOnly><SiteMap v-if="showMap" mode="pick" :sites="site ? [site] : sites.list" :pin="pin" height="300px" label="Map for setting the incident location. Click the map or drag the pin." @pick="pick" /></ClientOnly>
-
       <h2 class="step"><span>3</span>Report</h2>
       <label class="field" for="title">Short title <span class="muted">(optional)</span><input id="title" v-model="form.title" type="text" maxlength="60" placeholder="e.g. Hydraulic leak on EX-12" /></label>
       <label class="field" for="description">Description *
@@ -148,7 +147,7 @@ const attrs = (f) => ({ id: f, 'aria-invalid': !!errors.value[f], 'aria-describe
 .step:first-of-type { margin-top: 0.25rem; }
 .step span { width: 24px; height: 24px; border-radius: 50%; background: var(--accent); display: grid; place-items: center; font-size: 0.8rem; }
 .loc-actions { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 0.75rem 0; }
-.gps { display: flex; gap: 0.6rem; align-items: center; background: #dcfce7; color: #166534; border-radius: 10px; padding: 0.7rem 0.9rem; margin-bottom: 0.75rem; font-size: 0.92rem; }
+.gps { display: flex; gap: 0.6rem; align-items: center; background: #dcfce7; color: #166534; border-radius: 10px; padding: 0.7rem 0.9rem; margin: 0.75rem 0; font-size: 0.92rem; }
 .gps.warn { background: #fef3c7; color: #92400e; }
 .actions { display: flex; justify-content: flex-end; gap: 0.75rem; margin-top: 1.5rem; }
 </style>

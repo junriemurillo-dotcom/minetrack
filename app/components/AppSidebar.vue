@@ -38,10 +38,10 @@ const initials = computed(() => (auth.user?.full_name || '').split(' ').filter((
 
 onMounted(() => { if (!sites.list.length) sites.fetchAll() })
 
+// Full page load on sign-out, so no data from this user stays in memory for the next one.
 function logout() {
   auth.logout()
-  emit('navigate')
-  navigateTo('/login')
+  window.location.href = '/login'
 }
 </script>
 
