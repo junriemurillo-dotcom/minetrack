@@ -1,0 +1,13 @@
+[build]
+  command = "npm run generate"
+  publish = ".output/public"
+
+[build.environment]
+  NODE_VERSION = "22"
+
+# Single-page app: any address that isn't a real file opens the app,
+# so links like /incidents/INC-0244 work when opened or reloaded.
+[[redirects]]
+  from = "/*"
+  to = "/200.html"
+  status = 200
