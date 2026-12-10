@@ -4,6 +4,8 @@
 
 [build.environment]
   NODE_VERSION = "22"
+  # Build a plain static site (same as locally), instead of Netlify's own preset.
+  NITRO_PRESET = "static"
 
 # Single-page app: any address that isn't a real file opens the app,
 # so links like /incidents/INC-0244 work when opened or reloaded.
