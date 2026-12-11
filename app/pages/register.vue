@@ -1,5 +1,5 @@
 <script setup>
-import { Clock, Check } from 'lucide-vue-next'
+import { Clock, Check } from '@lucide/vue'
 import { useAuthStore } from '~/stores/auth'
 
 definePageMeta({ layout: false })

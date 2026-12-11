@@ -1,5 +1,5 @@
 <script setup>
-import { Tractor, TriangleAlert, Plus, ChevronRight, Clock, ClipboardList, CircleCheck } from 'lucide-vue-next'
+import { Tractor, TriangleAlert, Plus, ChevronRight, Clock, ClipboardList, CircleCheck } from '@lucide/vue'
 import { useAuthStore } from '~/stores/auth'
 import { useSitesStore } from '~/stores/sites'
 import { useEquipmentStore } from '~/stores/equipment'

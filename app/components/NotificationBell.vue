@@ -1,5 +1,5 @@
 <script setup>
-import { Bell } from 'lucide-vue-next'
+import { Bell } from '@lucide/vue'
 import { useNotificationsStore } from '~/stores/notifications'
 const store = useNotificationsStore()
 const open = ref(false)
