@@ -1,5 +1,5 @@
 <script setup>
-import { Factory } from 'lucide-vue-next'
+import { Factory } from '@lucide/vue'
 import { useAuthStore } from '~/stores/auth'
 
 definePageMeta({ layout: false })

@@ -2,7 +2,7 @@
 import {
   LayoutDashboard, Warehouse, Tractor, Users, Factory, TriangleAlert, ClipboardList, ClipboardCheck,
   FileText, User, LogOut, ChevronRight, ShieldCheck
-} from 'lucide-vue-next'
+} from '@lucide/vue'
 import { useAuthStore } from '~/stores/auth'
 import { useSitesStore } from '~/stores/sites'
 
