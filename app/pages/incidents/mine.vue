@@ -1,5 +1,5 @@
 <script setup>
-import { Plus, Bell } from 'lucide-vue-next'
+import { Plus, Bell } from '@lucide/vue'
 import { useIncidentsStore } from '~/stores/incidents'
 import { useAuthStore } from '~/stores/auth'
 import { useNotificationsStore } from '~/stores/notifications'

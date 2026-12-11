@@ -1,5 +1,5 @@
 <script setup>
-import { Check } from 'lucide-vue-next'
+import { Check } from '@lucide/vue'
 const props = defineProps({ status: String, compact: Boolean })
 const STEPS = [
   { value: 'reported', label: 'Reported' }, { value: 'under_review', label: 'Under review' },

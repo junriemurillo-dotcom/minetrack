@@ -1,5 +1,5 @@
 <script setup>
-import { UserPlus, Check, Pencil, X } from 'lucide-vue-next'
+import { UserPlus, Check, Pencil, X } from '@lucide/vue'
 import { useUsersStore } from '~/stores/users'
 import { useSitesStore } from '~/stores/sites'
 import { useAuthStore } from '~/stores/auth'

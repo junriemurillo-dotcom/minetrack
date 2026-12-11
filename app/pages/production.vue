@@ -1,5 +1,5 @@
 <script setup>
-import { Download } from 'lucide-vue-next'
+import { Download } from '@lucide/vue'
 import { useAuthStore } from '~/stores/auth'
 import { useSitesStore } from '~/stores/sites'
 

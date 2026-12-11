@@ -1,5 +1,5 @@
 <script setup>
-import { Plus, Search, MapPin } from 'lucide-vue-next'
+import { Plus, Search, MapPin } from '@lucide/vue'
 import { useIncidentsStore, STATUSES, OPEN_STATUSES } from '~/stores/incidents'
 import { useSitesStore } from '~/stores/sites'
 import { useAuthStore } from '~/stores/auth'

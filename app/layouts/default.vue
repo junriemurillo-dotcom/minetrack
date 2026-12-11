@@ -1,5 +1,5 @@
 <script setup>
-import { LayoutDashboard, FileText, TriangleAlert, ClipboardList, Menu, X } from 'lucide-vue-next'
+import { LayoutDashboard, FileText, TriangleAlert, ClipboardList, Menu, X } from '@lucide/vue'
 import { useAuthStore } from '~/stores/auth'
 
 const auth = useAuthStore()

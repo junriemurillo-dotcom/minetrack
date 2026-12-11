@@ -1,5 +1,5 @@
 <script setup>
-import { Crosshair, MapPin, TriangleAlert } from 'lucide-vue-next'
+import { Crosshair, MapPin, TriangleAlert } from '@lucide/vue'
 import { useIncidentsStore } from '~/stores/incidents'
 import { useSitesStore } from '~/stores/sites'
 import { useEquipmentStore } from '~/stores/equipment'
